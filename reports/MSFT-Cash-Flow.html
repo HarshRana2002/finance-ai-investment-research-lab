@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MSFT | Cash flow and quality of earnings</title>
+<style>body{background:#eef3f6;color:#15344b;font:16px/1.5 system-ui;margin:0}
+main{max-width:980px;margin:3vh auto;padding:4%;background:white}
+header{color:#006f66;letter-spacing:2px;font-weight:700;font-size:13px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+td,th{padding:10px;border-bottom:1px solid #cad5dd;text-align:right}
+th:first-child{text-align:left}.scroll{overflow-x:auto}a{color:#006f66}
+.callout{background:#eaf3ef;border-left:4px solid #00796d;padding:14px}
+footer{margin-top:24px;font-size:14px}input{width:100%;max-width:450px}
+output{font-weight:700;color:#006f66}</style>
+<main><header>MSFT / EQUITY RESEARCH / SESSION 03 PREPARATION</header>
+<h1>More operating cash, less free cash flow?</h1>
+<p>USD millions, fiscal year ended June 30. Actual historical figures.</p>
+<div class="scroll"><table><thead><tr><th>Fiscal year</th><th>Net income</th>
+<th>Operating cash flow</th><th>Cash capex</th><th>FCF proxy</th><th>Cash conversion</th>
+</tr></thead><tbody><tr><th>FY2024</th><td>88,136</td><td>118,548</td><td>44,477</td><td>74,071</td><td>1.35x</td></tr><tr><th>FY2025</th><td>101,832</td><td>136,162</td><td>64,551</td><td>71,611</td><td>1.34x</td></tr><tr><th>FY2026</th><td>133,749</td><td>182,935</td><td>115,948</td><td>66,987</td><td>1.37x</td></tr></tbody></table></div>
+<p class="callout">FY2026 versus FY2025: operating cash flow +34.4%,
+cash capex +79.6%, FCF proxy -6.5%.</p>
+<h2>Explore an isolated cash capex scenario</h2>
+<p>Hold FY2026 operating cash flow constant. Change capital spending to see its mechanical effect.
+This is hypothetical, not a forecast.</p>
+<label for="capex">Cash capex (USD millions)</label><br>
+<input id="capex" type="range" min="0" max="180000" step="1" value="115948">
+<p>Cash capex: <output id="spend">115,948</output> &nbsp;
+FCF proxy: <output id="fcf">66,987</output></p>
+<button id="reset">Reset to reported FY2026</button>
+<h2>Interpretation</h2><p>Cash conversion is operating cash flow divided by net income.
+Cash FCF proxy is operating cash flow less positive cash PPE additions. More cash from operations
+does not establish investment returns. Depreciation, working capital, tax timing and stock-based
+compensation all matter. This proxy excludes noncash investment, finance-lease principal,
+acquisitions and other investing outflows; it is not FCFF, FCFE or a measure of intrinsic value.</p>
+<footer>Source: <a href="https://www.microsoft.com/investor/reports/ar26/index.html">Microsoft 2026 Annual Report, consolidated cash flow statements</a>.
+Earlier years cross-checked with Session 1. No market-price data or trading advice.
+Learning checkpoint remains pending.</footer></main>
+<script>const slider=document.getElementById('capex');
+const format=n=>n.toLocaleString('en-US');
+function update(){const spend=Number(slider.value);document.getElementById('spend').value=format(spend);
+document.getElementById('fcf').value=format(182935-spend);}
+slider.addEventListener('input',update);
+document.getElementById('reset').addEventListener('click',()=>{slider.value=115948;update();});
+update();</script></html>

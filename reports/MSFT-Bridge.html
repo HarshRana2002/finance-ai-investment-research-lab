@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MSFT | Where did the margin gain go?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf2f5;font:16px/1.5 system-ui;color:#143149}
+main{max-width:800px;margin:auto;background:white;padding:clamp(16px,5vw,44px)}
+header,small{font-weight:700;letter-spacing:1.4px;font-size:12px;color:#08796f}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.1;margin:16px 0}h2{font-size:19px;margin:0 0 8px}
+div{display:grid;grid-template-columns:38% 1fr 54px;gap:6px;align-items:center;font-size:14px;padding:7px 0}
+span{position:relative;height:16px;background:linear-gradient(90deg,#eff3f6 49.6%,#748898 49.6% 50.4%,#eff3f6 50.4%)}
+i{position:absolute;height:100%}b,td{text-align:right;font-variant-numeric:tabular-nums}
+div:last-of-type{border-top:1px solid #cad6df;font-weight:bold}
+section{margin:22px 0;background:#11334b;padding:20px;color:white;border-radius:10px}
+select{display:block;width:100%;padding:10px;font:inherit;border-radius:6px;margin:6px 0 12px}
+output{display:block;color:#89efce;font-weight:600}summary{cursor:pointer;font-weight:bold}
+table{width:100%;font-size:14px;text-align:left}td,th{border-bottom:1px solid #dde5ea;padding:6px 0}
+footer{font-size:13px;margin-top:22px}a{color:#00685f}
+</style><main><header>INVESTMENT RESEARCH LAB &nbsp; / &nbsp; MSFT &nbsp; 02</header>
+<h1>Where did the margin gain go?</h1>
+<p>Microsoft earned more operating profit per dollar of sales in FY2025. Higher net other expenses offset that gain. A smaller tax provision per dollar of sales helped net margin rise slightly.</p>
+<small>FY2024 TO FY2025 &nbsp; / &nbsp; PERCENTAGE POINTS</small>
+<div>Operations<span><i style="left:50%;width:39.106266703445414%;background:#08796f"></i></span><b>+0.98</b></div><div>Other income / expense<span><i style="left:7.274258374656249%;width:42.72574162534375%;background:#bf542b"></i></span><b>-1.07</b></div><div>Tax effect<span><i style="left:50%;width:11.221167117181963%;background:#08796f"></i></span><b>+0.28</b></div><div>Net margin change<span><i style="left:50%;width:7.601692195283505%;background:#08796f"></i></span><b>+0.19</b></div>
+<details><summary>Check the income statements · USD millions</summary>
+<table><tr><th>June 30 year-end</th><td>FY2024</td><td>FY2025</td></tr><tr><th>Operating profit</th><td>109,433</td><td>128,528</td></tr><tr><th>Other income / (expense)</th><td>-1,646</td><td>-4,901</td></tr><tr><th>Pretax profit</th><td>107,787</td><td>123,627</td></tr><tr><th>Tax provision (subtract)</th><td>19,651</td><td>21,795</td></tr><tr><th>Net income</th><td>88,136</td><td>101,832</td></tr><tr><th>Revenue</th><td>245,122</td><td>281,724</td></tr></table>
+<p>Add the signed other result to operating profit. Subtract tax once. Divide each contribution by its own year's revenue before comparing years.</p></details>
+<section><h2>Try a different expense</h2>
+<label>FY2025 net other expense · USD millions
+<select id="expense"><option>4,901 · Reported</option><option>3,901 · Reduce by 1,000</option><option>1,646 · Use FY2024 amount</option><option>0 · Remove expense</option></select></label>
+<output id="result" aria-live="polite"></output>
+<p>Only the result above changes. The chart stays historical. Simulations hold revenue, operating profit and tax dollars fixed to isolate one effect. Actual taxes could change.</p></section>
+<details><summary>Practice before moving on</summary><p>Predict the change in net income if expense falls by $1 billion. Check the dropdown. Why does operating margin stay the same?</p></details>
+<footer>Source · <a href="https://www.microsoft.com/investor/reports/ar25/index.html">Microsoft 2025 Annual Report</a> · Income statements · Historical data and hypothetical scenarios</footer></main>
+<script>
+const cases=[["101,832", "36.15%", "+0"], ["102,832", "36.50%", "+1,000"], ["105,087", "37.30%", "+3,255"], ["106,733", "37.89%", "+4,901"]], menu=document.getElementById("expense");
+function show(){
+ const [net,margin,delta]=cases[menu.selectedIndex];
+ document.getElementById("result").textContent=(menu.selectedIndex?"Simulated":"Reported")+" · Net income $"+net+"m · Margin "+margin+" · Change "+delta+"m USD";
+}
+menu.onchange=show;
+show();
+</script></html>

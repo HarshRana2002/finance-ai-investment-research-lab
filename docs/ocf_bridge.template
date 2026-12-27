@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Microsoft | Earnings to operating cash flow</title>
+<style>body{margin:0;background:#eef3f6;color:#15344b;font:16px/1.5 system-ui}main{max-width:900px;background:white;margin:3vh auto;padding:clamp(16px,4vw,40px)}header{color:#006f66;letter-spacing:2px;font-weight:700;font-size:13px}h1{line-height:1.15}select{font:inherit;padding:8px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:9px;border-bottom:1px solid #cad5dd}td:last-child,th:last-child{text-align:right}.key{background:#eaf3ef;padding:14px}.pos{color:#006f66}.neg{color:#a23828}a{color:#006f66}footer{font-size:14px;margin-top:24px}svg{display:block;width:100%;height:auto}summary{cursor:pointer;font-weight:bold;margin:18px 0}</style>
+<main><header>MSFT / EQUITY RESEARCH / SESSION 03 PREPARATION</header><h1>Where did the operating cash come from?</h1>
+<p>Microsoft's indirect-method cash-flow statement. USD millions. Select a fiscal year ending June 30.</p>
+<label for="year">Fiscal year:</label> <select id="year">__OPTIONS__</select>
+<p class="key" id="equation" aria-live="polite"></p>
+<svg id="chart" viewBox="0 0 760 300" role="img" aria-label="Net income to operating cash flow waterfall"></svg>
+<details><summary>Expand the underlying reconciliation</summary><table><thead><tr><th>Reported line</th><th>Signed amount</th></tr></thead><tbody id="detail"></tbody></table></details>
+<h2>What to investigate</h2><p>Depreciation and stock compensation can be added back in the indirect cash-flow reconciliation, but are not automatically free of economic cost. Receivables typically reduce operating cash when they rise, while unearned revenue may increase operating cash when customers pay before revenue is recognized. The grouping here includes changes in long-term operating accounts and taxes as well as current working capital. A positive adjustment is not proof of fraud-free or sustainable earnings.</p>
+<footer>Source: <a href="__SOURCE__">Microsoft FY2026 Annual Report, consolidated cash-flow statements</a>. FY2024 and FY2025 amounts use the FY2026 filing’s presentation, including recast prior periods. Historical teaching case; not a forecast. Learning assessment still pending.</footer></main>
+<script>
+const data=__DATA__;
+const year=document.getElementById('year');
+const fmt=n=>n.toLocaleString('en-US');
+const signed=n=>n<0?'−'+fmt(-n):'+'+fmt(n);
+const NS='http://www.w3.org/2000/svg';
+function shape(tag, attrs, text){const el=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);if(text!==undefined)el.textContent=text;return el}
+function render(){
+ const {summary:s,details}=data.find(r=>r.year===Number(year.value));
+ document.getElementById('equation').textContent=fmt(s.net_income)+' '+signed(s.adjustments)+' '+signed(s.operating_changes)+' = '+fmt(s.operating_cash_flow)+' reconciled operating cash flow';
+ const chart=document.getElementById('chart');chart.replaceChildren();
+ const values=[s.net_income,s.adjustments,s.operating_changes,s.operating_cash_flow];
+ const starts=[0,s.net_income,s.net_income+s.adjustments,0];
+ const labels=['Net income','Adjustments','Operating changes','Operating cash'];
+ const scale=215/Math.max(1,...values.map((v,i)=>Math.max(starts[i],starts[i]+v)));
+ chart.append(shape('line',{x1:10,x2:750,y1:245,y2:245,stroke:'#b4c4cf'}));
+ values.forEach((v,i)=>{const x=32+i*185;const lo=Math.min(starts[i],starts[i]+v);const hi=Math.max(starts[i],starts[i]+v);
+ const y=245-hi*scale;const h=Math.max(1,(hi-lo)*scale);
+ chart.append(shape('rect',{x,y,width:130,height:h,rx:3,fill:i===0||i===3?'#15344b':v<0?'#b55441':'#00796d'}));
+ chart.append(shape('text',{x:x+65,y:y-5,'text-anchor':'middle','font-size':14,fill:'#15344b'},i===0||i===3?fmt(v):signed(v)));
+ chart.append(shape('text',{x:x+65,y:270,'text-anchor':'middle','font-size':13,fill:'#15344b'},labels[i]));});
+ const detail=document.getElementById('detail');detail.replaceChildren();details.forEach((item,i)=>{const row=document.createElement('tr');const label=document.createElement('td');label.textContent=item.label;const value=document.createElement('td');value.textContent=i===0?fmt(item.value):signed(item.value);value.className=item.value<0?'neg':'pos';row.append(label,value);detail.append(row);});
+ const total=document.createElement('tr');const label=document.createElement('th');label.textContent='Reconciled operating cash flow';const value=document.createElement('td');value.textContent=fmt(s.operating_cash_flow);total.append(label,value);detail.append(total);
+} year.value='2026';year.addEventListener('change',render);render();
+</script></html>
