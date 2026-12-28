@@ -12,7 +12,7 @@ MODULES=[
     ("analysis.py",),("bridge.py",),("cashflow.py",),("operating_cash_bridge.py",),
     ("financial_health.py",),("order_book.py",),("capital_returns.py",),
     ("research_db.py","--build"),("peer_compare.py",),("valuation.py",),("portfolio.py",),
-    ("tail_risk.py",),("backtest.py",),("robustness.py",),("evidence_research.py","--build"),
+    ("tail_risk.py",),("backtest.py",),("robustness.py",),("evidence_research.py","--build"),("historical_research.py","--demo"),
 ]
 
 

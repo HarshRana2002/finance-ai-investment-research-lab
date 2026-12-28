@@ -3,3 +3,5 @@ __pycache__/
 .env*
 .streamlit/secrets.toml
 data/lab_snapshot.sqlite3
+data/private_prices/
+local_outputs/
