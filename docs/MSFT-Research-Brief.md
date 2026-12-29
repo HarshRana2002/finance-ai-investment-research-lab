@@ -50,7 +50,7 @@ The proxy includes cash investment only; it excludes noncash asset acquisitions,
 
 - [Original Microsoft FY2026 annual report](https://www.microsoft.com/investor/reports/ar26/index.html): consolidated statements of cash flows; all three fiscal years.
 - [Lab CSV with original units and calculations](../reports/MSFT-Cash-Flow.csv).
-- [Interactive cash-flow report](../reports/MSFT-Operating-Cash-Bridge.html): download/open locally in a browser.
+- [Interactive cash-flow report](https://harshrana2002.github.io/finance-ai-investment-research-lab/reports/MSFT-Operating-Cash-Bridge.html): open directly in a browser, or use the local copy.
 - [Project README and build instructions](../README.md).
 - [Automated verification](https://github.com/HarshRana2002/finance-ai-investment-research-lab/actions): checks software calculations and reproducibility, not investment validity.
 

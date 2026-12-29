@@ -47,6 +47,6 @@ The finding is not that either real index performs this way. It is that one benc
 
 ## Integration with the lab
 
-- [Existing historical-strategy demonstration](../reports/Historical-Strategy-Demo.html) illustrates lagged signals, costs and benchmark comparison with synthetic inputs; open locally.
+- [Existing historical-strategy demonstration](https://harshrana2002.github.io/finance-ai-investment-research-lab/reports/Historical-Strategy-Demo.html) illustrates lagged signals, costs and benchmark comparison with synthetic inputs; open directly online.
 - [Microsoft research](MSFT-Research-Brief.md) and [S&P Global research](SPGI-Research-Brief.md) explain company fundamentals independently of index performance.
 - A licensed actual SPY-versus-QQQ study is a separate private extension; it requires an approved common-date price snapshot. This document ships no vendor price data, index levels, weights or derived historical returns, and does not claim a completed real Nasdaq-100 backtest.
