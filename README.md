@@ -18,7 +18,9 @@ An AI-assisted educational research platform for financial statement analysis, c
 
 **Verify:** [Microsoft FY2026 annual report](https://www.microsoft.com/investor/reports/ar26/index.html) · [Source-backed worksheet (CSV)](reports/MSFT-Cash-Flow.csv) · [Cash-flow bridge (interactive HTML, open locally)](reports/MSFT-Operating-Cash-Bridge.html) · [Automated test workflow](https://github.com/HarshRana2002/finance-ai-investment-research-lab/actions).
 
-**[Read the full Microsoft research brief →](docs/MSFT-Research-Brief.md)**
+**Research briefs:** [Microsoft: cash generation and capital intensity](docs/MSFT-Research-Brief.md) · [S&P Global: financial-data business and cross-industry cash-flow comparison](docs/SPGI-Research-Brief.md).
+
+The S&P Global brief uses the original FY2025 reporting scope, including Mobility; it flags the 2026 Mobility separation and the difference between issuer-specific and consistent cash-flow proxies.
 
 ## Two-minute demo
 
