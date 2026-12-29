@@ -18,6 +18,8 @@ An AI-assisted educational research platform for financial statement analysis, c
 
 **Verify:** [Microsoft FY2026 annual report](https://www.microsoft.com/investor/reports/ar26/index.html) · [Source-backed worksheet (CSV)](reports/MSFT-Cash-Flow.csv) · [Cash-flow bridge (interactive HTML, open locally)](reports/MSFT-Operating-Cash-Bridge.html) · [Automated test workflow](https://github.com/HarshRana2002/finance-ai-investment-research-lab/actions).
 
+**[Read the full Microsoft research brief →](docs/MSFT-Research-Brief.md)**
+
 ## Two-minute demo
 
 1. **Company research:** Read the case above, then open the cash-flow report locally and compare fiscal years. Inspect the reported figures and source.
