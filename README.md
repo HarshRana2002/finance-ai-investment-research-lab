@@ -2,6 +2,30 @@
 
 An AI-assisted educational research platform for financial statement analysis, capital efficiency, valuation sensitivity, portfolio risk, and simulated quantitative research. No investment advice or live trade execution.
 
+## Start here: a 60-second research case
+
+**Research question:** Why did Microsoft's operating cash flow rise while its free-cash-flow proxy fell?
+
+| Fiscal year ended June 30 | FY2025 | FY2026 | Change |
+| --- | ---: | ---: | ---: |
+| Operating cash flow (US$ billions) | 136.162 | 182.935 | +46.773 |
+| Cash additions to property and equipment (US$ billions) | 64.551 | 115.948 | +51.397 |
+| Free-cash-flow proxy (US$ billions) | 71.611 | 66.987 | −4.624 |
+
+**Finding:** Cash capex increased by more than operating cash flow, reducing the cash-flow proxy by US$4.624 billion despite stronger cash generation. This illustrates why an analyst should examine capital intensity alongside profitability, not infer cash availability from revenue or earnings growth alone.
+
+**Method:** Operating cash flow minus positive cash additions to property and equipment. This is a simple historical cash-flow proxy, not unlevered free cash flow, a valuation, or an investment recommendation. It excludes noncash capital additions, including assets acquired through finance leases.
+
+**Verify:** [Microsoft FY2026 annual report](https://www.microsoft.com/investor/reports/ar26/index.html) · [Source-backed worksheet (CSV)](reports/MSFT-Cash-Flow.csv) · [Cash-flow bridge (interactive HTML, open locally)](reports/MSFT-Operating-Cash-Bridge.html) · [Automated test workflow](../../actions).
+
+## Two-minute demo
+
+1. **Company research:** Read the case above, then open the cash-flow report locally and compare fiscal years. Inspect the reported figures and source.
+2. **Portfolio risk:** From the local dashboard, change allocation or correlation in the synthetic risk exercises. Ask how diversification affects volatility, rather than assuming it guarantees profits.
+3. **Strategy research:** Open the [synthetic benchmark demonstration](reports/Historical-Strategy-Demo.html) locally. Compare fixed momentum with buy-and-hold and the benchmark after transaction costs; keep negative results visible.
+
+The case and data table above can be read directly on GitHub without installation. Interactive HTML reports require a local browser; GitHub displays their source files rather than hosting them as a website.
+
 ## Explore the project
 
 Open [the interactive dashboard](reports/index.html) locally in a browser.
