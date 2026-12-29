@@ -1,12 +1,12 @@
 # Investment Research Lab | Master roadmap
 
-Updated December 27, 2026 · Educational research project · Toronto
+Original study sequence prepared December 27, 2026 · Educational research project
 
 ## Progress and handoff
 
 | Session | Software evidence | Learning checkpoint |
 |---|---|---|
-| 1. Sales and profit margins | Original commit 236d6fa, data, chart and five tests retained | Pending independent run and explanation of the growth denominator |
+| 1. Sales and profit margins | Original data, chart and five tests retained | Pending independent run and explanation of the growth denominator |
 | 2. From operations to net income | Two years reconciled, four dropdown cases, five additional tests | Await answers below before starting session 3 |
 | 3. Cash versus earnings | Supporting code, filing data, demo and four tests prepared ([Session 3 preparation](session3-prep.md)) | Locked until Session 2 assessment; trace cash flow and cash capex before advancing |
 
@@ -34,7 +34,7 @@ Session 13 repeated synthetic momentum experiments technically prepared ([prep n
 
 Session 14 source-grounded evidence retrieval and AI-ready evidence packet technically prepared ([prep notes](session14-prep.md)); no live model integration. Learning remains locked.
 
-## Current 30-minute session
+## Suggested 30-minute study session (when learning resumes)
 
 - **0–5 min** Explain why the 36,602 increase in sales is divided by 245,122. Revisit [session 1](session.md) if needed.
 - **5–12 min** Find the income statements in [Microsoft's filing](https://www.microsoft.com/investor/reports/ar25/index.html). Reconcile FY2025 in USD millions. Operating profit 128,528 plus signed other result (4,901) gives pretax profit 123,627. Subtract 21,795 tax to get 101,832 net income. Compare FY2024 in the demo.
@@ -69,4 +69,4 @@ The original 12 weeks are a planning estimate. Each row can take several session
 - Simulation only. No order routing or brokerage credentials. Record hypotheses, universe, benchmark, decision time, holding period, cost assumptions and rejection criteria before testing.
 - Respect publication lags, delistings, corporate actions and information available at each decision. Simulate fills after signals with fees, bid-ask spread, slippage, impact and applicable financing or borrow costs. Avoid counting spread twice. Stress costs and liquidity.
 - Split chronologically, use walk-forward validation, separate overlapping labels and reserve a final untouched period. Log failed trials, assess multiple testing and report uncertainty, turnover, drawdown and net results by regime. Treat inconclusive or negative results as valid findings.
-- Keep AI explanations traceable to source rows and calculations. Review data redistribution rights and secrets before public deployment. No remote or cloud publication yet.
+- Keep AI explanations traceable to source rows and calculations. Review data redistribution rights and secrets before public deployment. The public portfolio is a sanitized GitHub snapshot with filing-based research briefs, a benchmark methodology note and a visual overview. No cloud application or public vendor-price data. Technical preparation is not evidence that the learning assessments were completed.
