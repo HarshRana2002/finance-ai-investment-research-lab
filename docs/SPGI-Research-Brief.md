@@ -1,7 +1,7 @@
 # S&P Global | A financial-data business viewed through cash flow
 
 **Equity research case study • FY2023–FY2025 as originally reported • USD millions**  
-Finance & AI Investment Research Lab | AI-assisted educational analysis | Historical filing analysis, not investment advice
+Finance & AI Investment Research Lab | AI-assisted analysis | Historical filing analysis, not investment advice
 
 ## Thesis
 

@@ -53,7 +53,7 @@ def reconcile(rows, original):
     for row in original:
         for k in ("short_term","current_ltd","noncurrent_ltd"):
             if by_year[row["year"]][k] != row[k]:
-                raise ValueError("Debt mismatch with Session 1")
+                raise ValueError("Debt mismatch with Module 1")
 
 
 def report(rows):

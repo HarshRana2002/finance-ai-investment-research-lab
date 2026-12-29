@@ -38,7 +38,7 @@ def metrics(row):
 
 
 def reconcile(rows, original):
-    """Cross-check overlapping historical totals without changing prior lessons."""
+    """Cross-check overlapping historical totals without changing earlier comparison results."""
     by_year = {row["year"]: row for row in rows}
     for row in original:
         for key in ("net_income", "operating_cash_flow"):
@@ -74,7 +74,7 @@ th:first-child{{text-align:left}}.scroll{{overflow-x:auto}}a{{color:#006f66}}
 .callout{{background:#eaf3ef;border-left:4px solid #00796d;padding:14px}}
 footer{{margin-top:24px;font-size:14px}}input{{width:100%;max-width:450px}}
 output{{font-weight:700;color:#006f66}}</style>
-<main><header>MSFT / EQUITY RESEARCH / SESSION 03 PREPARATION</header>
+<main><header>MSFT / EQUITY RESEARCH / MODULE 03</header>
 <h1>More operating cash, less free cash flow?</h1>
 <p>USD millions, fiscal year ended June 30. Actual historical figures.</p>
 <div class="scroll"><table><thead><tr><th>Fiscal year</th><th>Net income</th>
@@ -96,8 +96,7 @@ does not establish investment returns. Depreciation, working capital, tax timing
 compensation all matter. This proxy excludes noncash investment, finance-lease principal,
 acquisitions and other investing outflows; it is not FCFF, FCFE or a measure of intrinsic value.</p>
 <footer>Source: <a href="{SOURCE}">Microsoft 2026 Annual Report, consolidated cash flow statements</a>.
-Earlier years cross-checked with Session 1. No market-price data or trading advice.
-Learning checkpoint remains pending.</footer></main>
+Earlier years cross-checked with Module 1. No market-price data or trading advice.</footer></main>
 <script>const slider=document.getElementById('capex');
 const format=n=>n.toLocaleString('en-US');
 function update(){{const spend=Number(slider.value);document.getElementById('spend').value=format(spend);

@@ -1,7 +1,7 @@
 # Microsoft | Cash generation and capital intensity
 
 **Equity research case study • FY2024–FY2026 • USD billions**  
-Finance & AI Investment Research Lab | AI-assisted educational research | Historical filing analysis, not investment advice
+Finance & AI Investment Research Lab | AI-assisted research | Historical filing analysis, not investment advice
 
 ## Executive summary
 
@@ -54,4 +54,4 @@ The proxy includes cash investment only; it excludes noncash asset acquisitions,
 - [Project README and build instructions](../README.md).
 - [Automated verification](https://github.com/HarshRana2002/finance-ai-investment-research-lab/actions): checks software calculations and reproducibility, not investment validity.
 
-**Project attribution:** AI-assisted educational research prototype. Calculations are reproducible from public filing data; the report makes no claim of independent investment performance or professional advisory experience.
+**Project attribution:** AI-assisted research prototype. Calculations are reproducible from public filing data; the report makes no claim of independent investment performance or professional advisory experience.

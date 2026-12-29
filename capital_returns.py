@@ -1,4 +1,4 @@
-"""Historical DuPont ROE and explicitly simplified ROIC teaching proxy."""
+"""Historical DuPont ROE and explicitly simplified ROIC illustrative proxy."""
 from pathlib import Path
 import csv
 import json

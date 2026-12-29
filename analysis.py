@@ -66,7 +66,7 @@ footer{{margin-top:22px;border-top:1px solid #cad5dd;padding-top:12px;font-size:
 <footer>All bars start at zero and share a 300,000 ceiling. Borrowings are year-end balances
 excluding leases. Other values cover the full year.<br>
 Source: <a href="https://www.microsoft.com/investor/reports/ar25/index.html">Microsoft 2025 Annual Report</a>
-· Historical teaching case</footer></main></html>"""
+· Historical filing case</footer></main></html>"""
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 # Finance & AI Investment Research Lab
 
-An AI-assisted educational research platform for financial statement analysis, capital efficiency, valuation sensitivity, portfolio risk, and simulated quantitative research. No investment advice or live trade execution.
+An AI-assisted research portfolio for financial statement analysis, capital efficiency, valuation sensitivity, portfolio risk, and simulated quantitative research. No investment advice or live trade execution.
 
 ![Two FY2025 filing-based comparisons: Microsoft versus S&P Global, operating margin and cash capital intensity](docs/Research-Overview.svg)
 
@@ -73,9 +73,9 @@ Open reports/index.html in your browser. The build regenerates reports, a local 
 
 Annual company financial figures come from [Microsoft FY2025](https://www.microsoft.com/investor/reports/ar25/index.html), [Microsoft FY2026](https://www.microsoft.com/investor/reports/ar26/index.html), and [Apple FY2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm). See module notes for units, source vintage, definitions and calculations. Separate synthetic returns and assumptions from filed historical figures. Retain negative strategy results, avoid look-ahead and distinguish software tests from investment validation. A local authorized-price import workflow is supported. Comprehensive point-in-time history, live model integration and cloud deployment remain future work.
 
-[Architecture](docs/ARCHITECTURE.md) · [Study roadmap](docs/ROADMAP.md) · [Release notes](docs/RELEASE-CHECKLIST.md)
+[Architecture](docs/ARCHITECTURE.md) · [Project inventory](docs/ROADMAP.md) · [Release notes](docs/RELEASE-CHECKLIST.md)
 
-This project is an AI-assisted educational prototype, not a production trading or advisory system. No order routing, brokerage credentials or live investment decisions. No license has been selected.
+This project is an AI-assisted research prototype, not a production trading or advisory system. No order routing, brokerage credentials or live investment decisions. No license has been selected.
 
 
 ## Fixed-rule benchmark research

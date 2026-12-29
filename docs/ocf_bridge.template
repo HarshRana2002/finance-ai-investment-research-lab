@@ -1,14 +1,14 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Microsoft | Earnings to operating cash flow</title>
 <style>body{margin:0;background:#eef3f6;color:#15344b;font:16px/1.5 system-ui}main{max-width:900px;background:white;margin:3vh auto;padding:clamp(16px,4vw,40px)}header{color:#006f66;letter-spacing:2px;font-weight:700;font-size:13px}h1{line-height:1.15}select{font:inherit;padding:8px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:9px;border-bottom:1px solid #cad5dd}td:last-child,th:last-child{text-align:right}.key{background:#eaf3ef;padding:14px}.pos{color:#006f66}.neg{color:#a23828}a{color:#006f66}footer{font-size:14px;margin-top:24px}svg{display:block;width:100%;height:auto}summary{cursor:pointer;font-weight:bold;margin:18px 0}</style>
-<main><header>MSFT / EQUITY RESEARCH / SESSION 03 PREPARATION</header><h1>Where did the operating cash come from?</h1>
+<main><header>MSFT / EQUITY RESEARCH / MODULE 03</header><h1>Where did the operating cash come from?</h1>
 <p>Microsoft's indirect-method cash-flow statement. USD millions. Select a fiscal year ending June 30.</p>
 <label for="year">Fiscal year:</label> <select id="year">__OPTIONS__</select>
 <p class="key" id="equation" aria-live="polite"></p>
 <svg id="chart" viewBox="0 0 760 300" role="img" aria-label="Net income to operating cash flow waterfall"></svg>
 <details><summary>Expand the underlying reconciliation</summary><table><thead><tr><th>Reported line</th><th>Signed amount</th></tr></thead><tbody id="detail"></tbody></table></details>
 <h2>What to investigate</h2><p>Depreciation and stock compensation can be added back in the indirect cash-flow reconciliation, but are not automatically free of economic cost. Receivables typically reduce operating cash when they rise, while unearned revenue may increase operating cash when customers pay before revenue is recognized. The grouping here includes changes in long-term operating accounts and taxes as well as current working capital. A positive adjustment is not proof of fraud-free or sustainable earnings.</p>
-<footer>Source: <a href="__SOURCE__">Microsoft FY2026 Annual Report, consolidated cash-flow statements</a>. FY2024 and FY2025 amounts use the FY2026 filing’s presentation, including recast prior periods. Historical teaching case; not a forecast. Learning assessment still pending.</footer></main>
+<footer>Source: <a href="__SOURCE__">Microsoft FY2026 Annual Report, consolidated cash-flow statements</a>. FY2024 and FY2025 amounts use the FY2026 filing’s presentation, including recast prior periods. Historical filing case; not a forecast.</footer></main>
 <script>
 const data=__DATA__;
 const year=document.getElementById('year');

@@ -2,7 +2,7 @@
 
 ## Current snapshot
 
-The public educational project includes source-traceable annual financial data, a local SQLite evidence layer, a reproducible HTML dashboard, simulated valuation and risk exercises, a fixed-rule synthetic benchmark demonstration, and an import interface for authorized local historical prices.
+The public research project includes source-traceable annual financial data, a local SQLite evidence layer, a reproducible HTML dashboard, simulated valuation and risk exercises, a fixed-rule synthetic benchmark demonstration, and an import interface for authorized local historical prices.
 
 Recruiter-facing resources:
 - [Visual filing comparison](Research-Overview.svg)

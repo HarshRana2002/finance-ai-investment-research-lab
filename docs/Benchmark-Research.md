@@ -1,7 +1,7 @@
 # Benchmark research | S&P 500 vs. Nasdaq-100
 
 **Market structure and research methodology • December 2026**  
-Finance & AI Investment Research Lab | Educational research, not investment advice
+Finance & AI Investment Research Lab | Research analysis, not investment advice
 
 ## Research question
 
