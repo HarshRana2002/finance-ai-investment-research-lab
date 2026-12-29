@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+  <title id="title">Microsoft and S&amp;P Global: operating margin and cash capital intensity</title>
+  <desc id="desc">FY2025 reported operating margins: Microsoft 45.62 percent and S&amp;P Global 42.24 percent. Cash capex as a share of operating cash flow: Microsoft 47.41 percent and S&amp;P Global 3.45 percent. Fiscal year ends differ and S&amp;P Global includes Mobility before separation.</desc>
+  <rect width="1000" height="520" rx="22" fill="#0b1626"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="44" y="44" fill="#76d9c8" font-size="15" font-weight="700" letter-spacing="2">FINANCE &amp; AI INVESTMENT RESEARCH LAB</text>
+    <text x="44" y="84" fill="#f1f5f9" font-size="30" font-weight="700">Similar margins, different cash reinvestment</text>
+    <text x="44" y="111" fill="#b8c7dd" font-size="16">FY2025 public filing comparison • cross-industry example</text>
+    <rect x="44" y="139" width="443" height="248" rx="16" fill="#142438" stroke="#2b415d"/>
+    <rect x="513" y="139" width="443" height="248" rx="16" fill="#142438" stroke="#2b415d"/>
+    <text x="65" y="176" fill="#f1f5f9" font-size="19" font-weight="700">Reported operating margin</text>
+    <text x="534" y="176" fill="#f1f5f9" font-size="19" font-weight="700">Cash capex / operating cash flow</text>
+    <g fill="#b8c7dd" font-size="14">
+      <text x="65" y="211">Microsoft</text><text x="465" y="211" text-anchor="end" fill="#f1f5f9" font-weight="700">45.62%</text>
+      <text x="65" y="270">S&amp;P Global</text><text x="465" y="270" text-anchor="end" fill="#f1f5f9" font-weight="700">42.24%</text>
+      <text x="534" y="211">Microsoft</text><text x="934" y="211" text-anchor="end" fill="#f1f5f9" font-weight="700">47.41%</text>
+      <text x="534" y="270">S&amp;P Global</text><text x="934" y="270" text-anchor="end" fill="#f1f5f9" font-weight="700">3.45%</text>
+    </g>
+    <g>
+      <rect x="65" y="222" width="400" height="21" rx="6" fill="#223952"/>
+      <rect x="65" y="222" width="364.96" height="21" rx="6" fill="#60a5fa"/>
+      <rect x="65" y="281" width="400" height="21" rx="6" fill="#223952"/>
+      <rect x="65" y="281" width="337.92" height="21" rx="6" fill="#2dd4bf"/>
+      <rect x="534" y="222" width="400" height="21" rx="6" fill="#223952"/>
+      <rect x="534" y="222" width="379.28" height="21" rx="6" fill="#60a5fa"/>
+      <rect x="534" y="281" width="400" height="21" rx="6" fill="#223952"/>
+      <rect x="534" y="281" width="27.6" height="21" rx="6" fill="#2dd4bf"/>
+    </g>
+    <g fill="#94a9c5" font-size="12">
+      <text x="65" y="322">0%</text><text x="265" y="322" text-anchor="middle">25%</text><text x="465" y="322" text-anchor="end">50%</text>
+      <text x="534" y="322">0%</text><text x="734" y="322" text-anchor="middle">25%</text><text x="934" y="322" text-anchor="end">50%</text>
+    </g>
+    <text x="65" y="359" fill="#e0e9f4" font-size="14">Gap: 3.38 percentage points</text>
+    <text x="534" y="359" fill="#e0e9f4" font-size="14">Gap: 43.96 percentage points</text>
+    <rect x="44" y="404" width="912" height="56" rx="12" fill="#173b3d"/>
+    <text x="61" y="428" fill="#a7f3d0" font-size="16" font-weight="700">Analyst takeaway</text>
+    <text x="61" y="448" fill="#e3f5f3" font-size="15">Profitability alone does not explain how much operating cash is reinvested.</text>
+    <text x="44" y="482" fill="#b8c7dd" font-size="13">FY2025 as originally filed: MSFT Jun 30; SPGI Dec 31, including Mobility. Reported capex definitions differ.</text>
+    <text x="44" y="501" fill="#b8c7dd" font-size="13">Source: FY2025 annual filings; see linked research briefs. Historical analysis, not investment advice.</text>
+  </g>
+</svg>
