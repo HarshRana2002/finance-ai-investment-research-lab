@@ -1,10 +1,26 @@
-# Public snapshot release notes
+# Public portfolio release notes
 
-This educational snapshot includes 14 prepared study sessions, reproducible financial datasets, an offline research evidence layer, and synthetic valuation, portfolio and backtest demonstrations. It deliberately excludes personal conversations, private practice results, and local development history.
+## Current snapshot
 
-Verified locally: 69 automated tests, dashboard links, and JavaScript syntax checks with Node.js. CI configuration is provided; remote CI and live hosting are separate from the local build. Browser interaction and accessibility require additional review.
+The public educational project includes source-traceable annual financial data, a local SQLite evidence layer, a reproducible HTML dashboard, simulated valuation and risk exercises, a fixed-rule synthetic benchmark demonstration, and an import interface for authorized local historical prices.
 
-Known gaps: actual historical adjusted prices and benchmark data, comprehensive point-in-time revisions, genuine issuer valuation forecasts, robust real-market walk-forward backtests, live language-model integration and cloud deployment. No investment advice or live trading.
+Recruiter-facing resources:
+- [Visual filing comparison](Research-Overview.svg)
+- [Microsoft cash-flow research brief](MSFT-Research-Brief.md)
+- [S&P Global historical research brief](SPGI-Research-Brief.md)
+- [S&P 500 / Nasdaq-100 benchmark research](Benchmark-Research.md)
+- [README and two-minute walkthrough](../README.md)
 
-Attribution is in each data module or report. No software license is selected. Review data rights and terms before republishing or reusing third-party source content.
+## Verification
 
+- [GitHub Actions](https://github.com/HarshRana2002/finance-ai-investment-research-lab/actions) runs the documented repository verification; the current status is visible there.
+- The build regenerates reports and SQLite data, checks dashboard links, runs unit tests, and checks JavaScript syntax when Node.js is available. Unit tests validate implementation, not investment performance. Browser and accessibility review remain separate.
+- Use the README reproduction instructions for a local run. The public repository and visual preview are online; the interactive reports run locally. GitHub Pages and a hosted application are not enabled.
+
+## Privacy and limitations
+
+The snapshot excludes personal conversations, private practice results, local development history, licensed vendor price observations, real-market strategy outputs and credentials. The public strategy demonstration and benchmark worked example are fictional. The company research briefs use public filings and identify reporting dates, methodology and scope changes.
+
+Known gaps include comprehensive point-in-time revisions, real prospective or walk-forward strategy validation, issuer-specific valuation forecasts, a connected live language model, real Nasdaq-100 benchmark study and production/cloud deployment. No investment advice or live trading is provided.
+
+No software license is selected. Review data rights and terms before republishing or reusing third-party source content.
