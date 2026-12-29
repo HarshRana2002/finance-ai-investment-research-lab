@@ -2,6 +2,10 @@
 
 An AI-assisted educational research platform for financial statement analysis, capital efficiency, valuation sensitivity, portfolio risk, and simulated quantitative research. No investment advice or live trade execution.
 
+![Two FY2025 filing-based comparisons: Microsoft versus S&P Global, operating margin and cash capital intensity](docs/Research-Overview.svg)
+
+[Open the full-sized research visual](docs/Research-Overview.svg).
+
 ## Start here: a 60-second research case
 
 **Research question:** Why did Microsoft's operating cash flow rise while its free-cash-flow proxy fell?
