@@ -16,7 +16,7 @@ An AI-assisted educational research platform for financial statement analysis, c
 
 **Method:** Operating cash flow minus positive cash additions to property and equipment. This is a simple historical cash-flow proxy, not unlevered free cash flow, a valuation, or an investment recommendation. It excludes noncash capital additions, including assets acquired through finance leases.
 
-**Verify:** [Microsoft FY2026 annual report](https://www.microsoft.com/investor/reports/ar26/index.html) · [Source-backed worksheet (CSV)](reports/MSFT-Cash-Flow.csv) · [Cash-flow bridge (interactive HTML, open locally)](reports/MSFT-Operating-Cash-Bridge.html) · [Automated test workflow](../../actions).
+**Verify:** [Microsoft FY2026 annual report](https://www.microsoft.com/investor/reports/ar26/index.html) · [Source-backed worksheet (CSV)](reports/MSFT-Cash-Flow.csv) · [Cash-flow bridge (interactive HTML, open locally)](reports/MSFT-Operating-Cash-Bridge.html) · [Automated test workflow](https://github.com/HarshRana2002/finance-ai-investment-research-lab/actions).
 
 ## Two-minute demo
 
