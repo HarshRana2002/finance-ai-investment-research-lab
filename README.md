@@ -22,6 +22,8 @@ An AI-assisted educational research platform for financial statement analysis, c
 
 The S&P Global brief uses the original FY2025 reporting scope, including Mobility; it flags the 2026 Mobility separation and the difference between issuer-specific and consistent cash-flow proxies.
 
+**Market benchmark research:** [S&P 500 vs. Nasdaq-100: methodology and worked fictional comparison](docs/Benchmark-Research.md).
+
 ## Two-minute demo
 
 1. **Company research:** Read the case above, then open the cash-flow report locally and compare fiscal years. Inspect the reported figures and source.
