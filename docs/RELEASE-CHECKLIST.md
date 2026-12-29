@@ -15,12 +15,12 @@ Recruiter-facing resources:
 
 - [GitHub Actions](https://github.com/HarshRana2002/finance-ai-investment-research-lab/actions) runs the documented repository verification; the current status is visible there.
 - The build regenerates reports and SQLite data, checks dashboard links, runs unit tests, and checks JavaScript syntax when Node.js is available. Unit tests validate implementation, not investment performance. Browser and accessibility review remain separate.
-- Use the README reproduction instructions for a local run. The public repository and visual preview are online; the interactive reports run locally. GitHub Pages and a hosted application are not enabled.
+- Use the README reproduction instructions for a local run. The public dashboard and interactive static reports are available on [GitHub Pages](https://harshrana2002.github.io/finance-ai-investment-research-lab/reports/index.html), with the same files also available for local use. Private data and local backend services are not deployed.
 
 ## Privacy and limitations
 
 The snapshot excludes personal conversations, private practice results, local development history, licensed vendor price observations, real-market strategy outputs and credentials. The public strategy demonstration and benchmark worked example are fictional. The company research briefs use public filings and identify reporting dates, methodology and scope changes.
 
-Known gaps include comprehensive point-in-time revisions, real prospective or walk-forward strategy validation, issuer-specific valuation forecasts, a connected live language model, real Nasdaq-100 benchmark study and production/cloud deployment. No investment advice or live trading is provided.
+Known gaps include comprehensive point-in-time revisions, real prospective or walk-forward strategy validation, issuer-specific valuation forecasts, a connected live language model, real Nasdaq-100 benchmark study and production backend deployment. No investment advice or live trading is provided.
 
 No software license is selected. Review data rights and terms before republishing or reusing third-party source content.

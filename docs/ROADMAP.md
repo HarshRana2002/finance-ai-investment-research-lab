@@ -25,7 +25,7 @@ An overview of the implemented financial analysis, data infrastructure, risk and
 - [S&P Global filing research brief](SPGI-Research-Brief.md)
 - [S&P 500 vs Nasdaq-100 benchmark methodology](Benchmark-Research.md)
 - [Visual research comparison](Research-Overview.svg)
-- [Interactive dashboard](../reports/index.html), open locally
+- [Live interactive dashboard](https://harshrana2002.github.io/finance-ai-investment-research-lab/reports/index.html) · [Local copy](../reports/index.html)
 - [Architecture](ARCHITECTURE.md) · [Release notes](RELEASE-CHECKLIST.md) · [Reproduction instructions](../README.md)
 
 ## Research standards

@@ -6,6 +6,8 @@ An AI-assisted research portfolio for financial statement analysis, capital effi
 
 [Open the full-sized research visual](docs/Research-Overview.svg).
 
+**[Open the interactive dashboard online →](https://harshrana2002.github.io/finance-ai-investment-research-lab/reports/index.html)** · No installation or sign-in required.
+
 ## Start here: a 60-second research case
 
 **Research question:** Why did Microsoft's operating cash flow rise while its free-cash-flow proxy fell?
@@ -34,11 +36,11 @@ The S&P Global brief uses the original FY2025 reporting scope, including Mobilit
 2. **Portfolio risk:** From the local dashboard, change allocation or correlation in the synthetic risk exercises. Ask how diversification affects volatility, rather than assuming it guarantees profits.
 3. **Strategy research:** Open the [synthetic benchmark demonstration](reports/Historical-Strategy-Demo.html) locally. Compare fixed momentum with buy-and-hold and the benchmark after transaction costs; keep negative results visible.
 
-The case and data table above can be read directly on GitHub without installation. Interactive HTML reports require a local browser; GitHub displays their source files rather than hosting them as a website.
+The case and data table above can be read directly on GitHub. The interactive reports are available on the [live dashboard](https://harshrana2002.github.io/finance-ai-investment-research-lab/reports/index.html) or can be opened locally after rebuilding.
 
 ## Explore the project
 
-Open [the interactive dashboard](reports/index.html) locally in a browser.
+Open the [live interactive dashboard](https://harshrana2002.github.io/finance-ai-investment-research-lab/reports/index.html) in a browser. The [local copy](reports/index.html) is also included.
 
 | Module | Evidence |
 | --- | --- |
